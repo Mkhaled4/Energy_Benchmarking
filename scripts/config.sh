@@ -1,0 +1,12 @@
+# Override any of these from the command line, e.g. INTERVAL_MS=10 ./scripts/run_all.sh
+: "${INTERVAL_MS:=100}"
+: "${DURATION_S:=60}"
+: "${SAMPLERS:=java ada c}"
+: "${RUN_ID:=$(date +%Y%m%d-%H%M%S)}"
+: "${OUT_DIR:=$ROOT/results/$RUN_ID}"
+: "${RUNS:=5}"
+: "${PAUSE_S:=10}"
+: "${JOULARCORE_LIB:=$ROOT/lib/libjoularcore.so}"
+: "${PHASES:=idle load}"
+: "${LOAD_CMD:=stress-ng --cpu $(nproc) --cpu-method matrixprod}"
+: "${LOAD_WARMUP_S:=5}"

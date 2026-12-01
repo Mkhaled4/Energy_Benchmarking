@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# C build output
+c/sampler
+c/*.o
+
+# Benchmark results
+results/
+
+# Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+bin/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# OS / editor junk
+.DS_Store
+*.swp
+*~
